@@ -1,12 +1,12 @@
 Here is what to do for Part 1 of this project.
 
 ### Create a repository
-Fork (not clone!) this Github repository into your own account. Then clone your forked version to your local machine.
+**Fork** (not clone!) this Github repository into your own account. Then clone your forked version onto your local machine.
 
 After that, create a Java project in your IDE using the `src` folder where you cloned the repository as the project's source folder.
 
 ### Develop some code
-Complete the definition of a Tavunu so it represents tavuni (that's plural for tavunu) according to the specifications below and the JUnit4 test file [[here|Initial JUnit 4 tests for Tavuni class]].
+Complete the definition of the Tavunu class so it represents tavuni (that's plural for tavunu) according to the specifications below and the JUnit4 test file [[here|Initial JUnit 4 tests for Tavuni class]].
 
 A Tavunu instance should have a name of the tuvunu, the amount of pava the tavunu holds, and their year of birth.
 
@@ -40,8 +40,13 @@ As you are developing the code, commit your changes at least **two times**.
 
 Submission
 ----------
-When you are finished, push your local changes to GitHub and add [me](https://github.com/mkonar-teach) as a collaborator.
+When you are finished:
+* Push your local changes to GitHub.
+* Add [me](https://github.com/mkonar-teach) as a collaborator.
+* Send me some text on the D2L Brightspace assignment so I know you have completed this part of the project.
 
+Grading
+-------
 For this part of the project, it is equally important that you:
 * Set up Git and GitHub correctly (as directed here).
 * Add all the needed code to complete the class definition.
