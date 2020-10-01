@@ -1,0 +1,1 @@
+Copyright © 2020 Mithat Konar. All rights reserved.
