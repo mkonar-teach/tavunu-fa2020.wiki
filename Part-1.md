@@ -6,7 +6,7 @@ Fork (not clone!) this Github repository into your own account. Then clone your 
 After that, create a Java project in your IDE using the `src` folder where you cloned the repository as the project's source folder.
 
 ### Develop some code
-Complete the definition of a Tavunu so it represents tavuni (that's plural for tavunu) according to the following specs. You can find the JUnit4 test file I will use to evaluate your work [[TBD]].
+Complete the definition of a Tavunu so it represents tavuni (that's plural for tavunu) according to the following specs. You can find the JUnit4 test file I will use to evaluate your work [[Initial JUnit 4 tests for Tavuni class]].
 
 A Tavunu instance should have a name of the tuvunu, the amount of pava the tavunu holds, and their year of birth.
 
