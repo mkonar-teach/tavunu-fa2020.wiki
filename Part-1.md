@@ -20,21 +20,7 @@ A Tavunu instance should also have the following methods:
 * An appropriate `toString()` method.
 * No-argument (default) and parameterized constructors.
 
-Also, create a command-line application that lets the user add _up to_ ten tavuni to a tribe. (In other words, let the user create a tribe of zero to ten tavuni.) Something along the lines of:
-
-    Let's create your tribe.
-    Do you want to add a tavunu to your tribe? [y/n]: y
-
-As each tavunu is added, the program should ask for all the details needed to create a tavunu. If the user enters invalid data, the program should not continue until valid data are entered. Something like:
-
-    What is this tavunu's name? Malvae
-    That's not a valid name. It must start with T or D.
-    What is this tavunu's name? dalvae
-    That's not a valid name. It must start with T or D.
-    What is this tavunu's name? Dalvae
-    How many pava does Dalvae hold? 42
-    ... etc. ...
-    Add another tavunu to your tribe? [y/n]: y
+You don't need to do anything with the project's "app" class in this part of the project.
 
 As you are developing the code, commit your changes at least **two times**. 
 
