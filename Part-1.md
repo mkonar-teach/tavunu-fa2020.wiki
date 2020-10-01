@@ -6,7 +6,7 @@ Fork (not clone!) this Github repository into your own account. Then clone your 
 After that, create a Java project in your IDE using the `src` folder where you cloned the repository as the project's source folder.
 
 ### Develop some code
-Complete the definition of a Tavunu so it represents tavuni (that's plural for tavunu) according to the following specs. You can find the JUnit4 test file I will use to evaluate your work [[Initial JUnit 4 tests for Tavuni class]].
+Complete the definition of a Tavunu so it represents tavuni (that's plural for tavunu) according to the specifications below and the JUnit4 test file [[here|Initial JUnit 4 tests for Tavuni class]].
 
 A Tavunu instance should have a name of the tuvunu, the amount of pava the tavunu holds, and their year of birth.
 
@@ -18,7 +18,7 @@ A Tavunu instance should also have the following methods:
 * `getPava()`: returns the amount of pava held by this tavunu.
 * Accessor and mutator for the year of their birth. Negative values are OK --- they correspond to BCE dates.
 * An appropriate `toString()` method.
-* No argument and parameterized constructors.
+* No-argument (default) and parameterized constructors.
 
 Also, create a command-line application that lets the user add _up to_ ten tavuni to a tribe. (In other words, let the user create a tribe of zero to ten tavuni.) Something along the lines of:
 
@@ -42,6 +42,6 @@ Submission
 ----------
 When you are finished, push your local changes to GitHub and add [me](https://github.com/mkonar-teach) as a collaborator.
 
-Note that it is equally important that:
-* You set up Git and GitHub correctly (as directed here).
-* You add all the needed source code to complete the class definition.
+For this part of the project, it is equally important that you:
+* Set up Git and GitHub correctly (as directed here).
+* Add all the needed code to complete the class definition.
