@@ -1,7 +1,7 @@
 Here is what to do for Part 1 of this project.
 
 ### Create a repository
-**Fork** (not clone!) this Github repository into your own account. Then clone your forked version onto your local machine.
+[Fork](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo) (not clone!) this Github repository into your own account. Then clone your forked version onto your local machine.
 
 After that, create a Java project in your IDE using the `src` folder where you cloned the repository as the project's source folder.
 
