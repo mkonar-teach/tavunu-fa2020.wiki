@@ -5,7 +5,7 @@ Here is what to do for Part 1 of this project.
 
 Then clone your forked version onto your local machine.
 
-After that, create a Java project in your IDE using the `src` folder where you cloned the repository as the project's source folder.
+After that, create a Java project in your IDE using the **`src`** folder where you cloned the repository as the project's source folder and **`test`** as the tests folder (i.e. the folder that will contain unit tests).
 
 ### Develop some code
 Complete the definition of the Tavunu class so it represents tavuni (that's plural for tavunu) according to the specifications below and the JUnit4 test file [[here|Initial JUnit 4 tests for Tavuni class]].
