@@ -1,3 +1,5 @@
+This is a JUnit 4 testing file.
+
 ```java
 
 import org.junit.Test;
