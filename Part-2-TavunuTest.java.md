@@ -1,4 +1,4 @@
-Note that this is not the same as [[Initial JUnit 4 tests for Tavuni class]]. This version assumes `Tavunu` is abstract.
+Note that this is not the same as [[Initial JUnit 4 tests for Tavuni class]]. This version assumes `Tavunu` is abstract. It is a JUnit 4 testing file.
 
 ```java
 
