@@ -53,7 +53,13 @@ The derived classes should _not_ have no-argument constructors.
 
 Unit tests
 ----------
-Unit tests for the five classes that make up the hierarchy are [[here|Part 2 JUnit 4 tests]]. Note that `TavunuTest.java` has been modified compared to Part 1. See below.
+The following are all JUnit 4 testing files.
+
+* [[Part 2 TavunuTest.java]] (This file has been modified compared to Part 1. See below.)
+* [[Part 2 AvoTest.java]]
+* [[Part 2 BeeleTest.java]]
+* [[Part 2 CrodeTest.java]]
+* [[Part 2 CrodeExaltedTest.java]]
 
 Tips
 ----
