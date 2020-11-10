@@ -17,7 +17,7 @@ When the application starts, there should be zero members in the tribe. The user
 * **Quit**
     * Unconditionally exits the application. (Don't check whether the latest changes have been saved; just exit the application.)
 
-A possible menu screen is show below
+A possible menu screen is show below.
 
 ```
 [a] Add a member
