@@ -63,8 +63,8 @@ You may either create a branch of your existing Tavunu project or create a new p
 When you are finished:
 
 * Push your changes to your GitHub repository.
-* If you have created a new repository for this project, **invite me as a collaborator**. Otherwise **tell me the name of the branch** I should look at.
-* Write some text for the D2L Brightspace assignment so I know you have completed this part of the project. Be sure to tell me what your GitHub user name is in that message.
+* If you have created a new repository for this project, **invite me as a collaborator**.
+* Write some text for the D2L Brightspace assignment so I know you have completed this part of the project. In that message, be sure to tell me what your GitHub user name is, whether you have created a new repository or are using your existing one, and the name of the branch you want me to look at.
 
 ### Assessment
 
